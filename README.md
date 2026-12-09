@@ -2,7 +2,7 @@
 
 Web ficticia de un showroom de deportivos en Madrid, creada como proyecto de portfolio. Está pensada como una experiencia visual: las luces del showroom se encienden con el scroll y cada coche se presenta con sus especificaciones señaladas sobre la foto.
 
-**🔗 [Ver la web en vivo](https://sergioperez3.github.io/lumen/)**
+**🔗 [Ver la web en vivo](https://sergioperez3.github.io/LUMEN-Performance-Cars/)**
 
 ![LUMEN](media/corvette.jpg)
 
